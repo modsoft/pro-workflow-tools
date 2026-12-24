@@ -4,11 +4,11 @@
 <h1 align="center">Pro Workflow Tools</h1>
 <p align="center">
   <strong>An Unreal Engine plugin featuring various powerful hotkey-focused level editor extensions for environment artists and world builders.</strong><br>
-  <strong>v1.0.0</strong>　·　UE 5.6 / 5.7 / 5.8 / 5.9　·　<a href="#custom-engine-builds-and-nvrtx">NvRTX 5.8 / 5.9</a>
+  <a href="CHANGELOG.md"><strong>v1.0.0</strong></a>　·　UE 5.6 / 5.7 / 5.8 / 5.9　·　<a href="#custom-engine-builds-and-nvrtx">NvRTX 5.8 / 5.9</a>
 </p>
 <p align="center">
   <a href="https://modsoft.tools/pro-workflow-tools/">Website &amp; videos</a> ·
-  Fab (coming soon) ·
+  <a href="#from-fab">Install from Fab</a> ·
   <a href="https://discord.gg/jHBFpKqt8c">Discord</a> ·
   <a href="https://github.com/modsoft/pro-workflow-tools/issues/new">Report a bug</a>
 </p>
@@ -82,7 +82,9 @@ Use **Selection Mode** and keep your cursor over the level viewport. These are t
 
 Select a decal material in the Content Browser, point at a wall and press `J`. Click to stamp it or drag it out to size. For something like a long water stain, I’ll usually start at the top of the wall, drag down to the ground, then scroll through a few variations.
 
-**No decals handy?** With no decal collections enabled, click **Set Up Decals** in the welcome window. This creates or reuses an example decal material, adds it to the `PWF_ExampleDecals` collection and registers that collection in **Plugin Settings → Decal Placement → Collections → Decal Collections**.
+**No decals handy?** If you have no decal collections enabled, click **Set Up Decals** in the welcome window. Click **Create** to make an example material in your project’s `Content/ProWorkflowTools` folder. The tool adds it to the `PWF_ExampleDecals` collection and registers the collection in **Plugin Settings → Decal Placement → Collections → Decal Collections**.
+
+If you already have a decal material named `M_PWF_ExampleDecal` there, setup reuses it. If a different kind of asset has that name, setup stops and leaves it alone.
 
 For your own library, add Content Browser Collections to that list. Enable **Include Subcategories** to browse each child collection separately.
 
