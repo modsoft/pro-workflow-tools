@@ -13,9 +13,9 @@
   <a href="https://github.com/modsoft/pro-workflow-tools/issues/new">Report a bug</a>
 </p>
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_Sizzle_01.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_Sizzle_01.jpg" width="800" alt="Pro Workflow Tools in Unreal Editor"><br>▶ Watch the showcase (1:15)</a>
-</p>
+https://github.com/user-attachments/assets/f32f819d-09d1-4f11-8839-24e7746fa044
+
+[Watch on modsoft.tools (1:15)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_Sizzle_01.mp4)
 
 ## About
 
@@ -86,9 +86,9 @@ Select a decal material in the Content Browser, point at a wall and press `J`. C
 
 For your own library, add Content Browser Collections to that list. Enable **Include Subcategories** to browse each child collection separately.
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_Decal_01.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_Decal_01.jpg" width="540" alt="Interactive Decal Placement in Unreal Editor"><br>▶ Watch Interactive Decal Placement (0:23)</a>
-</p>
+https://github.com/user-attachments/assets/4a2d858c-db45-4808-a6c3-00cd6bb3aeb6
+
+[Watch on modsoft.tools (0:23)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_Decal_01.mp4)
 
 | Place and edit | Action |
 | :--- | :--- |
@@ -120,9 +120,9 @@ With one decal selected, `J` opens it for editing. By default, the next stamp in
 
 Select a mesh, press `R` for Scale, then `B`. Grab the end of a wall and stretch it to meet the next piece. The opposite end stays put. Use **Faces**, **Edges** and **Corners** in the bottom bar to choose which handles you see.
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_BoxScale_01_br.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_BoxScale_01_br.jpg" width="540" alt="Bounding Box Scale in Unreal Editor"><br>▶ Watch Bounding Box Scale (0:22)</a>
-</p>
+https://github.com/user-attachments/assets/72b7bd41-b45c-4575-9ea0-da846791b16c
+
+[Watch on modsoft.tools (0:22)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_BoxScale_01_br.mp4)
 
 | While dragging a handle | Action |
 | :--- | :--- |
@@ -150,9 +150,9 @@ Hold `Tab` and pick a material right off a mesh. To change the brick across a wh
 
 Release `Tab` to finish. Instanced meshes and foliage aren’t supported by Material Clipboard.
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_MatClip_03.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_MatClip_03.jpg" width="540" alt="Material Clipboard in Unreal Editor"><br>▶ Watch Material Clipboard (0:05)</a>
-</p>
+https://github.com/user-attachments/assets/49f56e66-203c-4e1d-b8ca-f647098c5a06
+
+[Watch on modsoft.tools (0:05)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_MatClip_03.mp4)
 
 ## Actor Grid Paint
 
@@ -166,9 +166,9 @@ Select a mesh in the level and press `T`. Drag along a face to tile copies on it
 | One Static Mesh Actor and two or more meshes in the Content Browser | Build from the actor and scroll through the selected variations. For a reusable kit, put the source mesh and its variations in a Collection. |
 | Several Static Mesh Actors in the level | The selection becomes your palette, including each piece’s scale and material overrides. The original palette actors are protected. |
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_GridPaint_01.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_GridPaint_01.jpg" width="540" alt="Actor Grid Paint in Unreal Editor"><br>▶ Watch Actor Grid Paint (0:06)</a>
-</p>
+https://github.com/user-attachments/assets/bff0efa8-1fc3-469e-bdfa-ce98c91c3067
+
+[Watch on modsoft.tools (0:06)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_GridPaint_01.mp4)
 
 | While painting | Action |
 | :--- | :--- |
@@ -217,9 +217,9 @@ Edit a locked group much like a Level Instance. I like this for a dressed storef
 
 Under **Super Groups → Group Creation**, you can nest new groups in Outliner folders. Find pivot icons under **Show → Advanced → Group Pivot Icons**. Game View (`G`) hides them.
 
-<p align="center">
-  <a href="https://modsoft.tools/media/pro-workflow-tools/player/Vid_SuperGroup_01.mp4"><img src="https://modsoft.tools/media/pro-workflow-tools/player/Vid_SuperGroup_01.jpg" width="540" alt="Super Groups in Unreal Editor"><br>▶ Watch Super Groups (0:17)</a>
-</p>
+https://github.com/user-attachments/assets/b9f73688-3f4f-46db-a0ce-a1ffb86d8ba7
+
+[Watch on modsoft.tools (0:17)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_SuperGroup_01.mp4)
 
 ## DCC Standard Control Scheme
 
@@ -235,7 +235,9 @@ If you’re used to dragging a selection box in a DCC app, I highly recommend tr
 
 Select one fence post, then `Ctrl+Shift` drag across the whole fence. You’ll pick up the matching posts and leave the rails alone. Shift-click the post you want as the pivot before grouping.
 
-[▶ Watch Select Similar (0:05)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_SelectSimilar_02.mp4)
+https://github.com/user-attachments/assets/d763a165-40ae-4207-9c11-64f22b1ecfd8
+
+[Watch on modsoft.tools (0:05)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_SelectSimilar_02.mp4)
 
 ## Transforms and snapping
 
@@ -243,13 +245,17 @@ Select one fence post, then `Ctrl+Shift` drag across the whole fence. You’ll p
 
 Select a row of rotated chairs. Hold `Ctrl+Shift` while rotating (`E`) or scaling (`R`) to use each chair’s own pivot. With Move (`W`) in Local space, each chair slides along its own axes. In World space they all move in the same direction. In Parent space they follow their parents’ axes. A locked group moves as one piece.
 
-[▶ Watch Per-Actor Origin Transforms (0:17)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_PerActorTransform.mp4)
+https://github.com/user-attachments/assets/3dffc394-bbe4-42a3-b308-877791c4e6fd
+
+[Watch on modsoft.tools (0:17)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_PerActorTransform.mp4)
 
 **Precision Transforms**
 
 With DCC controls enabled, hold `Shift` before or during a gizmo drag to work at `10%` speed. Snapping keeps its usual increments. Add `Ctrl` to switch to individual origins at normal speed. If you use Shift to move the camera with an actor, rebind **Precision Modifier** or turn off **Precision Transforms**.
 
-[▶ Watch Precision Transforms (0:07)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_Precision01.mp4)
+https://github.com/user-attachments/assets/dc6c7e98-889e-4c6a-b90a-3042a482bb65
+
+[Watch on modsoft.tools (0:07)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_Precision01.mp4)
 
 **Snap hotkeys**
 
@@ -265,7 +271,9 @@ Tap your Unreal grid, rotation, scale, surface or 2D layer snap shortcut to togg
 | `Ctrl+D` | **Duplicate in Place**. Removes the usual grid nudge from **Edit → Duplicate**. Alt-drag still duplicates as usual. |
 | `H` then `Ctrl+Alt+H` | **Show Last Hidden**. Hide actors in batches with H. Bring back the most recent batch first, then press again to work backwards. |
 
-[▶ Watch Duplicate with Last Transform (0:10)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_DupeWLastTarns.mp4)
+https://github.com/user-attachments/assets/10b633d2-0110-400a-aef7-f876e3c14f41
+
+[Watch on modsoft.tools (0:10)](https://modsoft.tools/media/pro-workflow-tools/player/Vid_DupeWLastTarns.mp4)
 
 ## Settings
 
