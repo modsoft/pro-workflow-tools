@@ -79,6 +79,20 @@ These are the default hotkeys for each tool. Look at the bottom of the viewport 
 
 ---
 
+## DCC Standard Control Scheme
+
+A simple but powerful control scheme conversion for Unreal that brings DCC standard marquee select, add, and subtract controls. I highly recommend trying this. In the perspective viewport, it changes `LMB`/`Ctrl+LMB` drag default behavior to select/deselect via marquee, among various other changes.
+
+| Hotkey / Modifier | Action |
+| :--- | :--- |
+| `LMB` drag | Replace the selection. |
+| `Shift+LMB` drag | Add to it. |
+| `Ctrl+LMB` drag | Subtract from it. Ctrl-click a selected actor to deselect just that one. |
+| `Ctrl+Shift+LMB` drag | **Select Similar**. Add only actors matching the meshes or classes in your current selection. |
+| `Shift+LMB` click | Make an already selected actor the active pivot. This also works with DCC controls off. |
+
+---
+
 ## Interactive Decal Placement
 
 Drag, stamp, and edit decals in the scene. Select a deferred decal material in the Content Browser or a decal in the level and press `J`. If you’ve set up collections, scroll to browse your decals.
@@ -208,20 +222,6 @@ Super Groups extends Unreal’s existing groups. You can enter, isolate, and edi
 <img src="Docs/Media/super-groups-isolation.png" width="100%" alt="Grouped crates and props stay in color while Visualize Editing dims the rest of the level">
 
 Under **Super Groups → Group Creation**, you can nest new groups in Outliner folders. Find pivot icons under **Show → Advanced → Group Pivot Icons**. Game View (`G`) hides them.
-
----
-
-## DCC Standard Control Scheme
-
-A simple but powerful control scheme conversion for Unreal that brings DCC standard marquee select, add, and subtract controls. I highly recommend trying this. In the perspective viewport, it changes `LMB`/`Ctrl+LMB` drag default behavior to select/deselect via marquee, among various other changes.
-
-| Hotkey / Modifier | Action |
-| :--- | :--- |
-| `LMB` drag | Replace the selection. |
-| `Shift+LMB` drag | Add to it. |
-| `Ctrl+LMB` drag | Subtract from it. Ctrl-click a selected actor to deselect just that one. |
-| `Ctrl+Shift+LMB` drag | **Select Similar**. Add only actors matching the meshes or classes in your current selection. |
-| `Shift+LMB` click | Make an already selected actor the active pivot. This also works with DCC controls off. |
 
 ---
 
