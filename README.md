@@ -81,7 +81,7 @@ These are the default hotkeys for each tool. Look at the bottom of the viewport 
 
 ## DCC Standard Control Scheme
 
-A simple but powerful control scheme conversion for Unreal that brings DCC standard marquee select, add, and subtract controls. I highly recommend trying this. In the perspective viewport, it changes `LMB`/`Ctrl+LMB` drag default behavior to select/deselect via marquee, among various other changes.
+A simple but powerful control scheme conversion for Unreal that brings DCC standard marquee select, add, and subtract controls. In the perspective viewport, it changes `LMB`/`Ctrl+LMB` drag default behavior to select/deselect via marquee, among various other changes.
 
 | Hotkey / Modifier | Action |
 | :--- | :--- |
