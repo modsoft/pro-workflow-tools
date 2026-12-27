@@ -8,7 +8,6 @@
 </p>
 <p align="center">
   <a href="https://modsoft.tools/pro-workflow-tools/">Website &amp; videos</a> ·
-  <a href="#from-fab">Install from Fab</a> ·
   <a href="https://discord.gg/jHBFpKqt8c">Discord</a> ·
   <a href="https://github.com/modsoft/pro-workflow-tools/issues/new">Report a bug</a>
 </p>
@@ -63,7 +62,7 @@ For a **Blueprint-only project**, use a plugin package compiled against that exa
 
 ## Hotkeys
 
-These are the default bindings to initiate each primary tool or action. For some tools, there is a UI overlay at the bottom of the viewport that shows additional controls for the active tool.
+These are the default hotkeys for each tool. Look at the bottom of the viewport for additional controls while you work.
 
 |  Tool | Hotkey |
 | :--- | :--- |
@@ -78,16 +77,23 @@ These are the default bindings to initiate each primary tool or action. For some
 | [Duplicate with Last Transform](#transforms) | `Shift+D` |
 | [Duplicate in Place](#transforms) | `Ctrl+D` |
 
+---
+
 ## Interactive Decal Placement
 
-Drag, stamp, and edit decals in the scene. Press `J` to use your Content Browser selection, edit a selected decal in the level, or browse your decal collections with the scroll wheel.
+Drag, stamp, and edit decals in the scene. Select a deferred decal material in the Content Browser or a decal in the level and press `J`. If you’ve set up collections, scroll to browse your decals.
 
 **Set Up Decal Collections**
 
-If you haven’t set up any decal collections yet, click the blue **W** in the viewport toolbar and select **Set Up Decals**. Click **Create** to make an example material in your project’s `Content/ProWorkflowTools` folder. The tool adds it to the `PWF_ExampleDecals` collection and registers the collection in **Plugin Settings → Decal Placement → Collections → Decal Collections**.
+If you don’t have a decal selected or any collections set up, click the blue **W** in the Level Editor toolbar and choose **Set Up Decals**.
 
-Add Content Browser Collections to that list. Enable **Include Subcategories** to automatically include nested collections.
+Click **Create** to make an example material in your project’s `Content/ProWorkflowTools` folder. This also adds the material to `PWF_ExampleDecals` and registers the collection under **Plugin Settings → Decal Placement → Decal Collections**.
 
+<img src="Docs/Media/decal-collections.jpg" width="80%" alt="Decal Collections settings with PWF_ExampleDecals enabled">
+
+To browse your own decals with the scroll wheel, add your Content Browser collections to this list. Enable **Include Subcategories** to browse nested collections too.
+
+<img src="Docs/Media/interactive-decal-placement-hud.png" width="100%" alt="Interactive Decal Placement controls and hotkeys">
 
 | Hotkey / Modifier   | Action |
 | :--- | :--- |
@@ -102,6 +108,12 @@ Add Content Browser Collections to that list. Enable **Include Subcategories** t
 | `R` / `Backspace` | Toggle random rotation / reset placement adjustments for the next stamp. |
 | `Esc` / `J` | Back out of the current edit or preview / exit the tool. |
 
+**Browsing decals**
+
+Scroll to preview the next or previous decal on the surface under your cursor. Hold `Tab` and scroll to switch categories. The bottom bar shows the current category and decal.
+
+<img src="Docs/Media/decal-browsing.jpg" width="100%" alt="A wall decal preview with the matching Category and Current Decal dropdowns highlighted in the bottom bar">
+
 | Hotkey / Modifier | Action |
 | :--- | :--- |
 | `Scroll` / `Tab+Scroll` | Change decal / change category |
@@ -109,13 +121,15 @@ Add Content Browser Collections to that list. Enable **Include Subcategories** t
 | `W+Scroll` | Depth. Reduce it if a decal bleeds through a thin wall. |
 | `T+Scroll` / `S+Scroll` | Alpha / sort order |
 
-
+---
 
 ## Bounding Box Scale
 
 While using the Scale gizmo, press `B` to toggle Box Scale mode. Use the bottom bar to show or hide **Faces**, **Edges**, and **Corners**. Dragging face handles respects the relative grid snap settings. Edge and corner handles respect **scale snapping**.
 
-| While dragging a handle | Action |
+<img src="Docs/Media/bounding-box-scale-hud.png" width="44.32%" alt="Bounding Box Scale handles and modifiers">
+
+| Hotkey / Modifier   | Action |
 | :--- | :--- |
 | `Alt` | Scale from the center. |
 | `Ctrl` | Scale uniformly. |
@@ -123,15 +137,24 @@ While using the Scale gizmo, press `B` to toggle Box Scale mode. Use the bottom 
 | `V` | Snap to a vertex on another mesh. |
 | `B` after releasing | Return to the regular Scale gizmo. |
 
+You can also click the **Bounding Box Scale** button in the viewport toolbar.
+
+<img src="Docs/Media/bounding-box-shortcut.jpg" alt="Bounding Box Scale button highlighted next to the Scale gizmo in the viewport toolbar">
+
 > [!TIP]
 > **Flat Axis Detection Ratio** looks at the asset’s original proportions, and will not show handles for axes that are thinner than a certain threshold. For example, flat ground or thin wall assets won't display handles on their thinnest axes. Adjust to match your content, or set the ratio to `0` to keep handles on thin assets.
+
+---
 
 ## Material Clipboard
 
 Hold `Tab` to pick, apply, or clear a material on all matching slots under the cursor on your selection. Easily control Material Overrides on hundreds of actors with a single hotkey.
 
-| Hold `Tab` | Action |
+<img src="Docs/Media/material-clipboard-hud.png" width="56.04%" alt="Material Clipboard controls and hotkeys">
+
+| Hotkey / Modifier | Action |
 | :--- | :--- |
+| Hold `Tab` | Activate Material Clipboard |
 | `MMB` | Pick the material or material instance under the cursor. |
 | `LMB` / double-click `LMB` | Apply to matching slots / every slot. |
 | `RMB` / double-click `RMB` | Clear overrides on matching slots / every slot. |
@@ -139,13 +162,17 @@ Hold `Tab` to pick, apply, or clear a material on all matching slots under the c
 > [!IMPORTANT]
 > Slots match across actors **by slot name**. If several selected meshes have a `Window` slot, they’ll all update together.
 
+---
+
 ## Actor Grid Paint
 
 Select a mesh in the level, press `T`, and drag to tile it along a local grid. The grid follows the last mesh you selected or placed and favors the axis you’re looking at.
 
 Select multiple meshes in the level or Content Browser to build a palette. Scroll through it as you paint.
 
-| While painting | Action |
+<img src="Docs/Media/actor-grid-paint-hud.png" width="61.14%" alt="Actor Grid Paint controls and hotkeys">
+
+| Hotkey / Modifier | Action |
 | :--- | :--- |
 | `LMB` / drag | Place a new actor or replace the highlighted piece. |
 | `Scroll` / `Tab+Scroll` | Cycle through the palette / switch between available collections. |
@@ -162,11 +189,15 @@ Select multiple meshes in the level or Content Browser to build a palette. Scrol
 > [!NOTE]
 > **Prevent Intersect** checks for overlap using the threshold you set. It won’t detect geometry without collision.
 
+---
+
 ## Super Groups
 
 Super Groups extends Unreal’s existing groups. You can enter, isolate, and edit nested groups much like you would a Level Instance. Think of them as lightweight Level Instances stored directly in your level.
 
-| Shortcut | Action |
+<img src="Docs/Media/super-groups-editing-hud.png" width="50.95%" alt="Super Groups editing controls with Visualize Editing and Restrict Selection">
+
+| Hotkey / Modifier | Action |
 | :--- | :--- |
 | `Ctrl+G` | Group the selection. By default, the last selected actor sets the pivot. |
 | `Enter` / double-click a member | Enter the group. Double-click a nested member to step into its group. |
@@ -174,13 +205,17 @@ Super Groups extends Unreal’s existing groups. You can enter, isolate, and edi
 
 **Visualize Editing** dims everything outside the group. **Restrict Selection** keeps you from picking actors outside it. Switch either one independently in the bottom bar.
 
+<img src="Docs/Media/super-groups-isolation.png" width="100%" alt="Grouped crates and props stay in color while Visualize Editing dims the rest of the level">
+
 Under **Super Groups → Group Creation**, you can nest new groups in Outliner folders. Find pivot icons under **Show → Advanced → Group Pivot Icons**. Game View (`G`) hides them.
+
+---
 
 ## DCC Standard Control Scheme
 
 A simple but powerful control scheme conversion for Unreal that brings DCC standard marquee select, add, and subtract controls. I highly recommend trying this. In the perspective viewport, it changes `LMB`/`Ctrl+LMB` drag default behavior to select/deselect via marquee, among various other changes.
 
-| Selection | Action |
+| Hotkey / Modifier | Action |
 | :--- | :--- |
 | `LMB` drag | Replace the selection. |
 | `Shift+LMB` drag | Add to it. |
@@ -188,23 +223,32 @@ A simple but powerful control scheme conversion for Unreal that brings DCC stand
 | `Ctrl+Shift+LMB` drag | **Select Similar**. Add only actors matching the meshes or classes in your current selection. |
 | `Shift+LMB` click | Make an already selected actor the active pivot. This also works with DCC controls off. |
 
+---
 
 ## Transforms
 
+Pro Workflow Tools adds new transform hotkeys and modifiers, along with a few changes to Unreal’s default behavior. For example, **Duplicate in Place** removes the grid nudge when duplicating actors. Hold **Snap Toggle** to temporarily invert snapping while you drag.
+
 | Feature | Hotkey | Description |
 | :--- | :--- | :--- |
-| Per-Actor Origin Transforms | Hold `Ctrl+Shift` | Rotate or scale around each actor’s pivot. Move along each actor’s axes in Local space. |
-| Precision Transforms | Hold `Shift` | Drag the gizmo at 10% speed with DCC controls enabled. |
-| Snap Toggle | `X` (UE 5.8+) | Tap to toggle snapping for the active transform. Hold to invert. |
-| Surface Snapping | `Z` (UE 5.8+) | Tap to toggle surface snapping. Hold to invert. |
-| Global Snap Toggle | Unbound | Hold to invert snapping for the active handle, including Box Scale and Grid Paint bounds. |
+| Per-Actor Origin Transforms | Hold `Ctrl+Shift` | Rotate or scale around each actor’s pivot. In Local space, move along each actor’s own axes. |
+| Precision Transforms | Hold `Shift` | Slow down Move, Rotate and Scale drags. **Precision Sensitivity** defaults to 10%. |
+| Snap Toggle | `X` (UE 5.8+) | Tap to toggle snapping for the active transform. Hold to invert it temporarily. |
+| Surface Snapping | `Z` (UE 5.8+) | Tap to toggle snapping to surfaces. Hold to invert it temporarily. |
+| Global Snap Toggle | (Unbound by default) | Hold to invert snapping for the active handle, including Box Scale and Grid Paint bounds. |
 | Duplicate with Last Transform | `Shift+D` | Duplicate the selection and repeat the last move, rotation or scale. |
 | Duplicate in Place | `Ctrl+D` | Duplicate without the grid offset. |
-| Show Last Hidden | `Ctrl+Alt+H` | Restore actors hidden with `H`, one batch at a time, newest first. |
+| Show Last Hidden | `Ctrl+Alt+H` | Restore last batch of hidden actors |
+
+---
 
 ## Settings
 
-I've designed Pro Workflow Tools as a modular toolkit, so you can enable the features you want and change their hotkeys. Click the blue **W** to see the tool splash page, and turn individual tools on or off. For more options, click the arrow beside the blue **W** and choose **Plugin Settings**, or go to **Editor Preferences → Plugins → Pro Workflow Tools**.
+I've designed Pro Workflow Tools as a modular toolkit, so you can enable the features you want and change their hotkeys.
+
+<img src="Docs/Media/plugin-toolbar.png" width="74" alt="Pro Workflow Tools toolbar button and three-dot menu">
+
+Click the blue **W** to open the splash page and turn individual tools on or off. For more options, click the **⋮** menu beside the **W** and choose **Plugin Settings**, or go to **Editor Preferences → Plugins → Pro Workflow Tools**.
 
 - **Shortcuts** — Click a key on the welcome screen or open **Editor Preferences → Keyboard Shortcuts**. Search for the command name.
 - **Appearance** — Change **Tools Accent Color** under **Viewport Overlays**. This affects all tools, the viewport HUD and the mouse pointer.
@@ -230,6 +274,6 @@ For questions, feedback, or workflow suggestions, [join the Discord!](https://di
 
 ---
 
-[Back to shortcuts](#hotkeys)　·　[Pro Workflow Tools](https://modsoft.tools/pro-workflow-tools/)　·　[modsoft.tools](https://modsoft.tools/)
+[Back to top](#hotkeys)
 
 Copyright © 2026 Trey McNair. All rights reserved.

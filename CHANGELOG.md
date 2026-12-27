@@ -4,14 +4,33 @@
 
 ## v1.0.0
 
-First release for Unreal Engine 5.6–5.9.
+Initial public release. See the [README](README.md) for in-depth descriptions of the features, settings, and use cases.
 
-- **Actor Grid Paint** — Paint modular kits, pick a piece from the scene, swap variations and adjust tile bounds.
-- **Interactive Decal Placement** — Draw, stamp and edit decals in the viewport. Create an example decal on demand from the welcome window.
-- **Bounding Box Scale** — Resize a mesh from its faces, edges or corners and snap to nearby vertices.
-- **Material Clipboard** — Pick a material and apply or clear overrides across matching slots.
-- **Super Groups** — Step inside locked groups, isolate their members and set group pivots.
-- **Viewport controls** — Drag to select, find similar actors, transform around individual origins and make fine adjustments.
-- **Shortcuts** — Repeat the last transform, duplicate in place, restore the last hidden batch and hold to toggle snapping.
+**Compatibility**
 
-The editor interface supports English, Japanese, Korean, Simplified Chinese, French, German, Polish and Russian.
+- Unreal Engine 5.6, 5.7, 5.8, 5.9 + NvRTX 5.8, 5.9
+- Windows 64-bit
+
+**Tools & Features**
+
+- DCC Standard Control Scheme
+- Material Clipboard
+- Actor Grid Paint
+- Interactive Decal Placement
+- Bounding Box Scale
+- Per-Actor Origin Transforms
+- Super Groups
+- Duplicate with Last Transform
+- Duplicate In Place
+- Show Last Hidden
+- Allow Re-selecting Actors
+
+**Editor Integration**
+
+- Splash and toolbar menu
+- Comprehensive plugin settings and individual feature toggles
+- Interactive viewport overlay system
+
+**Localization**
+
+- English, Japanese, Korean, Simplified Chinese, French, German, Polish and Russian.
