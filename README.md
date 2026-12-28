@@ -85,11 +85,11 @@ A simple but powerful control scheme conversion for Unreal that brings DCC stand
 
 | Hotkey / Modifier | Action |
 | :--- | :--- |
-| `LMB` drag | Replace the selection. |
-| `Shift+LMB` drag | Add to it. |
-| `Ctrl+LMB` drag | Subtract from it. Ctrl-click a selected actor to deselect just that one. |
+| `LMB` drag | Marquee select   |
+| `Shift+LMB` drag | Add to selection |
+| `Ctrl+LMB` drag | Subtract from selection, Ctrl-click a selected actor to deselect |
 | `Ctrl+Shift+LMB` drag | **Select Similar**. Add only actors matching the meshes or classes in your current selection. |
-| `Shift+LMB` click | Make an already selected actor the active pivot. This also works with DCC controls off. |
+| `Shift+LMB` click | Make an already selected actor the active pivot. |
 
 ---
 
@@ -132,7 +132,7 @@ Scroll to preview the next or previous decal on the surface under your cursor. H
 | :--- | :--- |
 | `Scroll` / `Tab+Scroll` | Change decal / change category |
 | `Shift+Scroll` / `Ctrl+Scroll` | Size / rotation |
-| `W+Scroll` | Depth. Reduce it if a decal bleeds through a thin wall. |
+| `W+Scroll` | Projection Depth |
 | `T+Scroll` / `S+Scroll` | Alpha / sort order |
 
 ---
